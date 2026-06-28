@@ -1,1 +1,1 @@
-Welcome to the ArchVault-Versioner wiki!
+Welcome to the ArchVault Versioner wiki!
